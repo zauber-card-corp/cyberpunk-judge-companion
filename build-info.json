@@ -1,8 +1,11 @@
 {
   "gameRulesCount": 619,
-  "tournamentRuleSections": 40,
+  "tournamentRuleSections": 66,
   "comprehensiveUpdated": "November 17, 2026",
   "tournamentUpdated": "December 3, 2026",
   "offline": true,
-  "status": "prototype"
+  "status": "updated prototype",
+  "faqGeneralCount": 25,
+  "faqCardCount": 278,
+  "faqUpdated": "November 9, 2026"
 }

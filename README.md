@@ -31,3 +31,15 @@ Open `http://localhost:8000`. For installation as a PWA and service-worker offli
 The indexed source text was extracted from the supplied PDFs. PDF extraction can flatten tables, columns, and formatting; visual symbols and diagrams may not be preserved. Use the official PDFs as the final authority, especially for complex penalty tables and the current card-ban list. The quick-reference summaries are navigation aids, not independent policy. Validate all rulings against the exact official section and current event instructions before tournament use.
 
 This is an unofficial prototype. Confirm permission/licensing before public redistribution of official source text. It does not connect to Melee.gg or retrieve live tournament standings, card bans, or policy updates.
+
+
+## Update 4 — CRM / TRM / Rules FAQ
+
+- Replaced Judge Tools with the official Rules FAQ (25 general answers and 278 card-specific answers, based on the 51-page FAQ updated November 9, 2026).
+- Renamed the Comprehensive Rules tab and added its own search field.
+- Added independent search fields for Comprehensive Rules, Tournament Rules, and Rules FAQ.
+- The top search now searches across all three reference databases and labels results by source.
+- Split nested Tournament Rules subsection headings into individual entries (including 3.4.1–3.4.6).
+- Updated the service-worker cache to `cyberpunk-judge-v4` and added `faq.json` to offline assets.
+
+Note: The PDF text extraction does not preserve some card keyword and icon glyphs. The FAQ questions and answers are retained as extracted; consult the linked official FAQ for visual symbols and authoritative formatting.
