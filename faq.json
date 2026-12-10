@@ -5,7 +5,7 @@
   "general": [
     {
       "id": "G001",
-      "question": "If a Unit has , can I use its the turn it's played?",
+      "question": "If a Unit has [ADRENALINE], can I use its the turn it's played?",
       "answer": "No",
       "card": null
     },
@@ -23,7 +23,7 @@
     },
     {
       "id": "G004",
-      "question": "If my ready friendly Unit with is being attacked, can it use ?",
+      "question": "If my ready friendly Unit with [BLOCKER] is being attacked, can it use [BLOCKER]?",
       "answer": "No",
       "card": null
     },
@@ -41,8 +41,8 @@
     },
     {
       "id": "G007",
-      "question": "Can I use a Legend's in the Legends area?",
-      "answer": "No. The Legend must be on the field to use .",
+      "question": "Can I use a Legend's [BLOCKER] in the Legends area?",
+      "answer": "No. The Legend must be on the field to use [BLOCKER].",
       "card": null
     },
     {
@@ -59,13 +59,13 @@
     },
     {
       "id": "G010",
-      "question": "Can I spend a Legend for an Eddie when playing it with it's own ?",
+      "question": "Can I spend a Legend for an Eddie when playing it with it's own [GO SOLO]?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G011",
-      "question": "Can I play a Legend without using if it has ?",
+      "question": "Can I play a Legend without using [GO SOLO] if it has [GO SOLO]?",
       "answer": "Yes",
       "card": null
     },
@@ -101,7 +101,7 @@
     },
     {
       "id": "G017",
-      "question": "My Rival plays a am I allowed to respond with a ?",
+      "question": "My Rival plays a [QUICK] am I allowed to respond with a [QUICK]?",
       "answer": "No",
       "card": null
     },
@@ -143,7 +143,7 @@
     },
     {
       "id": "G024",
-      "question": "Can I play a Legend to the field from the Legends area without using ?",
+      "question": "Can I play a Legend to the field from the Legends area without using [GO SOLO]?",
       "answer": "Yes, as long as the Legend has a numeric cost value, you may pay its cost to play it to the field. It enters the field with lag, and in the same orientation it was in the Legends area.",
       "card": null
     },
@@ -397,7 +397,7 @@
     },
     {
       "id": "C041",
-      "question": "When you play this Unit with , can it declare an attack this turn?",
+      "question": "When you play this Unit with [ADRENALINE], can it declare an attack this turn?",
       "answer": "No.",
       "card": "CORPO SECURITY"
     },
@@ -475,7 +475,7 @@
     },
     {
       "id": "C054",
-      "question": "During the React step, you chose Draw 1 when resolving Dexter Deshawn's . If that card has the Keyword, can you play it during the same React step?",
+      "question": "During the React step, you chose Draw 1 when resolving Dexter Deshawn's [CALL]. If that card has the [QUICK] Keyword, can you play it during the same React step?",
       "answer": "Yes.",
       "card": "DEXTER DESHAWN: OFF THE GRID"
     },
@@ -721,7 +721,7 @@
     },
     {
       "id": "C095",
-      "question": "On the same turn after you resolved playing a Program, you play a Jacked-In Voodoo Boy with . Can you declare an attack with the Jacked-In Voodoo Boy?",
+      "question": "On the same turn after you resolved playing a Program, you play a Jacked-In Voodoo Boy with [ADRENALINE]. Can you declare an attack with the Jacked-In Voodoo Boy?",
       "answer": "Yes.",
       "card": "JACKED-IN VOODOO BOY"
     },
@@ -907,7 +907,7 @@
     },
     {
       "id": "C126",
-      "question": "When La Llorona uses , do I increase a Gig for her second effect before or after the ensuing fight?",
+      "question": "When La Llorona uses [BLOCKER], do I increase a Gig for her second effect before or after the ensuing fight?",
       "answer": "Before.",
       "card": "LA LLORONA: GHOST OF THE PAST"
     },
@@ -1009,7 +1009,7 @@
     },
     {
       "id": "C143",
-      "question": "If I played a Legend with , can it declare an attack if my rival has a MaxTac Suppression Team?",
+      "question": "If I played a Legend with [GO SOLO], can it declare an attack if my rival has a MaxTac Suppression Team?",
       "answer": "No.",
       "card": "MAXTAC SUPPRESSION TEAM"
     },
@@ -1633,7 +1633,7 @@
     },
     {
       "id": "C247",
-      "question": "If you play this Unit on your rival's turn and give another friendly Unit with cost 5 or less , can you now attack with that Unit on your rival's turn?",
+      "question": "If you play this Unit on your rival's turn and give another friendly Unit with cost 5 or less [ADRENALINE], can you now attack with that Unit on your rival's turn?",
       "answer": "No.",
       "card": "VALENTINO STREET RACER"
     },
@@ -1771,7 +1771,7 @@
     },
     {
       "id": "C270",
-      "question": "If the Unit Yorinobu is playing has , can it attack the rival Gig area this turn?",
+      "question": "If the Unit Yorinobu is playing has [ADRENALINE], can it attack the rival Gig area this turn?",
       "answer": "Yes.",
       "card": "YORINOBU ARASAKA: STEEL DRAGON"
     },

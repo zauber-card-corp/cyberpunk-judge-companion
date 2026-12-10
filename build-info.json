@@ -4,8 +4,10 @@
   "comprehensiveUpdated": "November 17, 2026",
   "tournamentUpdated": "December 3, 2026",
   "offline": true,
-  "status": "updated prototype",
+  "status": "keyword text restored in FAQ",
   "faqGeneralCount": 25,
   "faqCardCount": 278,
-  "faqUpdated": "November 9, 2026"
+  "faqUpdated": "November 9, 2026",
+  "faqKeywordTextRestored": true,
+  "faqKeywordFormatting": "[ALL CAPS]"
 }

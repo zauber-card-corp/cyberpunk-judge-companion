@@ -9,7 +9,7 @@ Offline-first, mobile-friendly quick-reference PWA combining two official source
 
 - Search the Comprehensive Rules and Tournament Rules independently.
 - Browse game rules by chapter and tournament policies by section.
-- Judge Tools combines curated table-side summaries from both manuals, with links to the underlying rule sections.
+- The Rules FAQ includes 25 general answers and 278 card-specific answers.
 - Official text views show the source manual and PDF page number.
 - Responsive mobile layout and offline cache after the first successful load.
 
@@ -42,4 +42,11 @@ This is an unofficial prototype. Confirm permission/licensing before public redi
 - Split nested Tournament Rules subsection headings into individual entries (including 3.4.1–3.4.6).
 - Updated the service-worker cache to `cyberpunk-judge-v4` and added `faq.json` to offline assets.
 
-Note: The PDF text extraction does not preserve some card keyword and icon glyphs. The FAQ questions and answers are retained as extracted; consult the linked official FAQ for visual symbols and authoritative formatting.
+Note: The PDF text extraction does not preserve some card keyword and icon glyphs. Keyword text that was rendered as colored blocks in the FAQ PDF has been restored in square-bracket form (for example, `[ADRENALINE]`, `[BLOCKER]`, and `[QUICK]`) so it remains searchable and readable offline. Some non-keyword game-action symbols are still not represented as text; consult the official FAQ for those symbols and authoritative formatting.
+
+
+## Update 5 — FAQ keyword text
+
+- Restored missing keyword labels in 14 FAQ entries using the rendered text in the supplied 51-page PDF.
+- Keyword labels use uppercase square-bracket notation, such as `[ADRENALINE]`, `[BLOCKER]`, `[GO SOLO]`, `[QUICK]`, and `[CALL]`.
+- Updated the service-worker cache to `cyberpunk-judge-v5` so returning devices fetch the corrected FAQ data.
