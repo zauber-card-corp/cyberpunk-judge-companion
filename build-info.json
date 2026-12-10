@@ -4,10 +4,21 @@
   "comprehensiveUpdated": "November 17, 2026",
   "tournamentUpdated": "December 3, 2026",
   "offline": true,
-  "status": "keyword text restored in FAQ",
+  "status": "full FAQ keyword transcription restored from source PDF",
   "faqGeneralCount": 25,
   "faqCardCount": 278,
   "faqUpdated": "November 9, 2026",
   "faqKeywordTextRestored": true,
-  "faqKeywordFormatting": "[ALL CAPS]"
+  "faqKeywordFormatting": "[ALL CAPS]",
+  "faqKeywordBlocksRestored": 124,
+  "faqKeywordTerms": [
+    "ADRENALINE",
+    "BLOCKER",
+    "GO SOLO",
+    "QUICK",
+    "ATTACK",
+    "DEFEATED",
+    "PLAY",
+    "CALL"
+  ]
 }

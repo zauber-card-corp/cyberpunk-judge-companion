@@ -50,3 +50,13 @@ Note: The PDF text extraction does not preserve some card keyword and icon glyph
 - Restored missing keyword labels in 14 FAQ entries using the rendered text in the supplied 51-page PDF.
 - Keyword labels use uppercase square-bracket notation, such as `[ADRENALINE]`, `[BLOCKER]`, `[GO SOLO]`, `[QUICK]`, and `[CALL]`.
 - Updated the service-worker cache to `cyberpunk-judge-v5` so returning devices fetch the corrected FAQ data.
+
+
+## Update 6 — Complete FAQ keyword transcription
+
+- Reprocessed all 51 rendered PDF pages and restored all 124 colored keyword labels found in the source FAQ, in both questions and answers.
+- Restored terms include `[ADRENALINE]`, `[BLOCKER]`, `[GO SOLO]`, `[QUICK]`, `[ATTACK]`, `[DEFEATED]`, `[PLAY]`, and `[CALL]`.
+- All 303 FAQ entries (25 general and 278 card-specific) were matched in source order; every detected keyword label is bracketed and searchable.
+- Updated the service-worker cache to `cyberpunk-judge-v6`.
+
+The separate card-action icons and other non-keyword symbols are still not transcribed as words.

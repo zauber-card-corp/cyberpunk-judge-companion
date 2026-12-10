@@ -11,13 +11,13 @@
     },
     {
       "id": "G002",
-      "question": "Can I use a Unit's effect the turn it's played?",
+      "question": "Can I use a Unit's [BLOCKER] effect the turn it's played?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G003",
-      "question": "If I have used a friendly Unit's to redirect an attack, can I use on another Unit to redirect that attack again to that Unit?",
+      "question": "If I have used a friendly Unit's [BLOCKER] to redirect an attack, can I use [BLOCKER] on another Unit to redirect that attack again to that Unit?",
       "answer": "Yes",
       "card": null
     },
@@ -29,13 +29,13 @@
     },
     {
       "id": "G005",
-      "question": "Can I use when my Rival is attacking the Gig area and not another Unit?",
+      "question": "Can I use [BLOCKER] when my Rival is attacking the Gig area and not another Unit?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G006",
-      "question": "Can I use when my Rival is attacking another Unit and not the friendly Gig area?",
+      "question": "Can I use [BLOCKER] when my Rival is attacking another Unit and not the friendly Gig area?",
       "answer": "Yes",
       "card": null
     },
@@ -47,13 +47,13 @@
     },
     {
       "id": "G008",
-      "question": "Can I use the turn I called my Legend?",
+      "question": "Can I use [GO SOLO] the turn I called my Legend?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G009",
-      "question": "Can I on a spent Legend?",
+      "question": "Can I [GO SOLO] on a spent Legend?",
       "answer": "Yes",
       "card": null
     },
@@ -77,25 +77,25 @@
     },
     {
       "id": "G013",
-      "question": "When a Legend uses is it still a Legend?",
+      "question": "When a Legend uses [GO SOLO] is it still a Legend?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G014",
-      "question": "Can I use a during my turn?",
+      "question": "Can I use a [QUICK] during my turn?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G015",
-      "question": "Can I use more than 1 during my Rival's attack?",
+      "question": "Can I use more than 1 [QUICK] during my Rival's attack?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G016",
-      "question": "Does allow me to use the turn the Unit is played?",
+      "question": "Does [QUICK] allow me to use the turn the Unit is played?",
       "answer": "No",
       "card": null
     },
@@ -107,25 +107,25 @@
     },
     {
       "id": "G018",
-      "question": "When I have mulitple effects that activate and go into pending at the same time. Can I choose any order to resolve them?",
+      "question": "When I have mulitple [ATTACK] effects that activate and go into pending at the same time. Can I choose any order to resolve them?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G019",
-      "question": "I have a Unit with and a Unit with \"When a friendly Unit attacks. Draw 1\". Will I be able to choose the order to resolve them?",
+      "question": "I have a Unit with [ATTACK] and a Unit with \"When a friendly Unit attacks. Draw 1\". Will I be able to choose the order to resolve them?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G020",
-      "question": "I have a Unit with and a Unit with \"When a friendly Legend is spent. Draw 1\". Will I be able to choose the order to resolve them?",
+      "question": "I have a Unit with [PLAY] and a Unit with \"When a friendly Legend is spent. Draw 1\". Will I be able to choose the order to resolve them?",
       "answer": "Yes",
       "card": null
     },
     {
       "id": "G021",
-      "question": "If a Unit or Legend with would be defeated but is prevented by an effect. Will I still get the effect?",
+      "question": "If a Unit or Legend with [DEFEATED] would be defeated but is prevented by an effect. Will I still get the [DEFEATED] effect?",
       "answer": "No",
       "card": null
     },
@@ -144,7 +144,7 @@
     {
       "id": "G024",
       "question": "Can I play a Legend to the field from the Legends area without using [GO SOLO]?",
-      "answer": "Yes, as long as the Legend has a numeric cost value, you may pay its cost to play it to the field. It enters the field with lag, and in the same orientation it was in the Legends area.",
+      "answer": "Yes, as long as the Legend has a numeric cost value, you may pay its cost to play it to the field. It enters the field with lag, and",
       "card": null
     },
     {
@@ -163,13 +163,13 @@
     },
     {
       "id": "C002",
-      "question": "When Adam Smasher is called or flipped to the face-up position, will the effect trigger?",
+      "question": "When Adam Smasher is called or flipped to the face-up position, will the [PLAY] effect trigger?",
       "answer": "No.",
       "card": "ADAM SMASHER: ENDER OF LEGENDS"
     },
     {
       "id": "C003",
-      "question": "When you activate the effect and play your Adam Smasher to the field area will the effect trigger?",
+      "question": "When you activate the [GO SOLO] effect and play your Adam Smasher to the field area will the [PLAY] effect trigger?",
       "answer": "Yes.",
       "card": "ADAM SMASHER: ENDER OF LEGENDS"
     },
@@ -181,7 +181,7 @@
     },
     {
       "id": "C005",
-      "question": "If your Adam Smasher is played during your Rival's turn will the effect trigger?",
+      "question": "If your Adam Smasher is played during your Rival's turn will the [PLAY] effect trigger?",
       "answer": "Yes.",
       "card": "ADAM SMASHER: METAL OVER MEAT"
     },
@@ -271,7 +271,7 @@
     },
     {
       "id": "C020",
-      "question": "A Unit's trigger goes into pending at the same time as this Gear's \"When this Unit or Legend is spent\" effect. If you activate the pending Arasaka Emergency Radioport effect first, can you fully resolve it to call a Legend before resolving the pending trigger?",
+      "question": "A Unit's [ATTACK] trigger goes into pending at the same time as this Gear's \"When this Unit or Legend is spent\" effect. If you activate the pending Arasaka Emergency Radioport effect first, can you fully resolve it to call a Legend before resolving the pending [ATTACK] trigger?",
       "answer": "Yes.",
       "card": "ARASAKA EMERGENCY RADIOPORT"
     },
@@ -283,7 +283,7 @@
     },
     {
       "id": "C022",
-      "question": "Can you activate on this Unit if your Rival has no cards in their hand?",
+      "question": "Can you activate [BLOCKER] on this Unit if your Rival has no cards in their hand?",
       "answer": "Yes.",
       "card": "AUGMENTED NEGOTIATORS"
     },
@@ -325,43 +325,43 @@
     },
     {
       "id": "C029",
-      "question": "When resolving the effect of Caliber, do you have to defeat a rival Unit with cost 2 or less if there is a valid target?",
+      "question": "When resolving the [PLAY] effect of Caliber, do you have to defeat a rival Unit with cost 2 or less if there is a valid target?",
       "answer": "Yes.",
       "card": "CALIBER: TOTENTANZ'S TOP DOG"
     },
     {
       "id": "C030",
-      "question": "When resolving the effect, if the Rival discards 1 more and that card's cost equals the value of a friendly Gig, will that Rival have to discard 1 more?",
+      "question": "When resolving the [DEFEATED] effect, if the Rival discards 1 more and that card's cost equals the value of a friendly Gig, will that Rival have to discard 1 more?",
       "answer": "No.",
       "card": "CALIBER: TOTENTANZ'S TOP DOG"
     },
     {
       "id": "C031",
-      "question": "Last turn, your rival resolved the effect of a Chrome Fang. Then, on your turn, you play a friendly Unit with and successfully attack the rival's Gig area. Can you steal a rival Gig with a value higher than that Unit's power?",
+      "question": "Last turn, your rival resolved the [PLAY] effect of a Chrome Fang. Then, on your turn, you play a friendly Unit with [ADRENALINE] and successfully attack the rival's Gig area. Can you steal a rival Gig with a value higher than that Unit's power?",
       "answer": "No.",
       "card": "CHROME FANG"
     },
     {
       "id": "C032",
-      "question": "If you resolve the effect of a Chrome Fang's effect and it is then defeated on the same turn, will rival Units now be able to steal friendly Gigs with value higher than their power on the following rival's turn?",
+      "question": "If you resolve the effect of a Chrome Fang's [PLAY] effect and it is then defeated on the same turn, will rival Units now be able to steal friendly Gigs with value higher than their power on the following rival's turn?",
       "answer": "No.",
       "card": "CHROME FANG"
     },
     {
       "id": "C033",
-      "question": "After resolving the effect, will rival Units be able to steal a friendly Gig with a value matching their power?",
+      "question": "After resolving the [PLAY] effect, will rival Units be able to steal a friendly Gig with a value matching their power?",
       "answer": "Yes.",
       "card": "CHROME FANG"
     },
     {
       "id": "C034",
-      "question": "After you resolve Chrome Fang's effect, can your rival Units still declare an attack on your friendly Gig area, even if all friendly Gigs have a value higher than their power?",
+      "question": "After you resolve Chrome Fang's [PLAY] effect, can your rival Units still declare an attack on your friendly Gig area, even if all friendly Gigs have a value higher than their power?",
       "answer": "Yes.",
       "card": "CHROME FANG"
     },
     {
       "id": "C035",
-      "question": "If a rival Unit has an effect \"When this Unit steals a Gig, steal an additional Gig,\" can it steal a friendly Gig with a higher value than its power if you resolved the effect on Chrome Fang the previous turn?",
+      "question": "If a rival Unit has an effect \"When this Unit steals a Gig, steal an additional Gig,\" can it steal a friendly Gig with a higher value than its power if you resolved the [PLAY] effect on Chrome Fang the previous turn?",
       "answer": "No.",
       "card": "CHROME FANG"
     },
@@ -451,7 +451,7 @@
     },
     {
       "id": "C050",
-      "question": "When resolving the effect, do you have to draw 2?",
+      "question": "When resolving the [PLAY] effect, do you have to draw 2?",
       "answer": "Yes.",
       "card": "DELAMAIN: RIDESHARE AI"
     },
@@ -469,7 +469,7 @@
     },
     {
       "id": "C053",
-      "question": "When you are resolving the effect of Dexter Deshawn, can you choose \"Give a friendly Unit +2 power this turn\" even if there are no friendly Units?",
+      "question": "When you are resolving the [CALL] effect of Dexter Deshawn, can you choose \"Give a friendly Unit +2 power this turn\" even if there are no friendly Units?",
       "answer": "Yes.",
       "card": "DEXTER DESHAWN: OFF THE GRID"
     },
@@ -487,7 +487,7 @@
     },
     {
       "id": "C056",
-      "question": "When resolving the or effect, if you choose 0 when adjusting a Gig, does that still count as adjusting the Gig?",
+      "question": "When resolving the [PLAY] or [ATTACK] effect, if you choose 0 when adjusting a Gig, does that still count as adjusting the Gig?",
       "answer": "No.",
       "card": "DEXTER DESHAWN: ONE LAST CHANCE"
     },
@@ -505,19 +505,19 @@
     },
     {
       "id": "C059",
-      "question": "When resolving the 1 €$ effect of Dum Dum, can you choose a friendly Unit that has no Gear equipped?",
+      "question": "When resolving the [QUICK] 1 €$ effect of Dum Dum, can you choose a friendly Unit that has no Gear equipped?",
       "answer": "Yes.",
       "card": "DUM DUM: MAELSTROM TRIGGERMAN"
     },
     {
       "id": "C060",
-      "question": "Once you have resolved the 1 €$, effect of Dum Dum on a friendly Unit equipped with one Gear. If that Gear is defeated during this turn, will the friendly Unit lose the +1 power?",
+      "question": "Once you have resolved the [QUICK] 1 €$, effect of Dum Dum on a friendly Unit equipped with one Gear. If that Gear is defeated during this turn, will the friendly Unit lose the +1 power?",
       "answer": "No.",
       "card": "DUM DUM: MAELSTROM TRIGGERMAN"
     },
     {
       "id": "C061",
-      "question": "Your effect on a V equipped with Dying Night resolves, and then that V is defeated. You end your turn. Will you still get to ready 2 Eddies?",
+      "question": "Your [ATTACK] effect on a V equipped with Dying Night resolves, and then that V is defeated. You end your turn. Will you still get to ready 2 Eddies?",
       "answer": "Yes.",
       "card": "DYING NIGHT: V'S PISTOL"
     },
@@ -529,19 +529,19 @@
     },
     {
       "id": "C063",
-      "question": "When you resolve El Sombrerón's effect, can you choose any max Gig if there are multiple?",
+      "question": "When you resolve El Sombrerón's [ATTACK] effect, can you choose any max Gig if there are multiple?",
       "answer": "Yes.",
       "card": "EL SOMBRERÓN: LA VENGANZA LENTA"
     },
     {
       "id": "C064",
-      "question": "After you resolve El Sombrerón's effect, if the chosen max Gig's value changes, will the power gained from the resolved effect also change?",
+      "question": "After you resolve El Sombrerón's [ATTACK] effect, if the chosen max Gig's value changes, will the power gained from the resolved [ATTACK] effect also change?",
       "answer": "No.",
       "card": "EL SOMBRERÓN: LA VENGANZA LENTA"
     },
     {
       "id": "C065",
-      "question": "When resolving the effect, can you choose not to pay 2 €$ even if you can?",
+      "question": "When resolving the [ATTACK] effect, can you choose not to pay 2 €$ even if you can?",
       "answer": "Yes.",
       "card": "EL SOMBRERÓN: LA VENGANZA LENTA"
     },
@@ -554,19 +554,19 @@
     {
       "id": "C067",
       "question": "If you have a Unit affected by Evelyn Parker's effect, do you have to attack with that Unit at the start of the Main Phase?",
-      "answer": "No. - You may do other actions before declaring an attack with the Unit; you will not be able to end your turn if it is still possible to declare an attack with the Unit.",
+      "answer": "No. - You may do other actions before declaring an attack with the Unit; you will not be able to end your turn if it is still possible",
       "card": "EVELYN PARKER: BEAUTIFUL ENIGMA"
     },
     {
       "id": "C068",
-      "question": "When resolving the effect, do you have to draw 1?",
+      "question": "When resolving the [ATTACK] effect, do you have to draw 1?",
       "answer": "Yes.",
       "card": "EVELYN PARKER: SCHEMING SIREN"
     },
     {
       "id": "C069",
-      "question": "If your ☆ (Street Cred) is 0, is that considered an even number? No.",
-      "answer": "FLOOR IT",
+      "question": "☆ If your (Street Cred) is 0, is that considered an even number?",
+      "answer": "No.",
       "card": "FIELD OPERATOR"
     },
     {
@@ -589,7 +589,7 @@
     },
     {
       "id": "C073",
-      "question": "When resolving the effect, can you still defeat a friendly Gear even if there is no rival Unit with cost 3 or less?",
+      "question": "When resolving the [PLAY] effect, can you still defeat a friendly Gear even if there is no rival Unit with cost 3 or less?",
       "answer": "Yes.",
       "card": "GILDED MATÓN"
     },
@@ -607,37 +607,37 @@
     },
     {
       "id": "C076",
-      "question": "Can you activate on Goro Takemura during the React step in the legends area?",
+      "question": "Can you activate [BLOCKER] on Goro Takemura during the React step in the legends area?",
       "answer": "No.",
       "card": "GORO TAKEMURA: HANDS UNCLEAN"
     },
     {
       "id": "C077",
-      "question": "After you resolve Goro Takemura's effect with none of your friendly Legends face-up, will Goro Takemura have +5 later during the same turn if all of your friendly Legends become face-up?",
+      "question": "After you resolve Goro Takemura's [ATTACK] effect with none of your friendly Legends face-up, will Goro Takemura have +5 later during the same turn if all of your friendly Legends become face-up?",
       "answer": "No.",
       "card": "GORO TAKEMURA: LOSING HIS WAY"
     },
     {
       "id": "C078",
-      "question": "During the same turn after the effect on Goro Takemura resolves, if at any point a friendly Legend that is face-up is turned face-down, or is otherwise not face-up but remains friendly, will your Goro Takemura no longer have the +5 power?",
+      "question": "During the same turn after the [ATTACK] effect on Goro Takemura resolves, if at any point a friendly Legend that is face-up is turned face-down, or is otherwise not face-up but remains friendly, will your Goro Takemura no longer have the +5 power?",
       "answer": "No.",
       "card": "GORO TAKEMURA: LOSING HIS WAY"
     },
     {
       "id": "C079",
-      "question": "During the same turn, after the effect on Goro Takemura resolves when there are no face-up friendly Legends, and later that turn all your friendly Legends are face-up, will Goro Takemura have +5 power?",
+      "question": "During the same turn, after the [ATTACK] effect on Goro Takemura resolves when there are no face-up friendly Legends, and later that turn all your friendly Legends are face-up, will Goro Takemura have +5 power?",
       "answer": "No.",
       "card": "GORO TAKEMURA: LOSING HIS WAY"
     },
     {
       "id": "C080",
-      "question": "When resolving Goro Takemura's effect, if there are no friendly Legends in the field or the legends area, does Goro Takemura have +5 power?",
+      "question": "When resolving Goro Takemura's [ATTACK] effect, if there are no friendly Legends in the field or the legends area, does Goro Takemura have +5 power?",
       "answer": "No. - If there are 0 friendly Legends, then there are no friendly Legends face-up.",
       "card": "GORO TAKEMURA: LOSING HIS WAY"
     },
     {
       "id": "C081",
-      "question": "If you play a Unit during the React step and then give it with Goro Takemura's effect, will you be able to then activate on the Unit you played this turn?",
+      "question": "If you play a Unit during the React step and then give it [BLOCKER] with Goro Takemura's effect, will you be able to then activate [BLOCKER] on the Unit you played this turn?",
       "answer": "Yes.",
       "card": "GORO TAKEMURA: VENGEFUL BODYGUARD"
     },
@@ -655,7 +655,7 @@
     },
     {
       "id": "C084",
-      "question": "Does a friendly Unit have to use given to it by the 1 €$, effect from Goro Takemura to trigger Goro Takemura's second effect?",
+      "question": "Does a friendly Unit have to use [BLOCKER] given to it by the [QUICK] 1 €$, effect from Goro Takemura to trigger Goro Takemura's second effect?",
       "answer": "No.",
       "card": "GORO TAKEMURA: VENGEFUL BODYGUARD"
     },
@@ -691,7 +691,7 @@
     },
     {
       "id": "C090",
-      "question": "When resolving the effect, can you defeat a Gear even if the cost does not equal the value of a friendly Gig?",
+      "question": "When resolving the [PLAY] effect, can you defeat a Gear even if the cost does not equal the value of a friendly Gig?",
       "answer": "Yes.",
       "card": "HEYWOOD RIPPERDOC"
     },
@@ -715,7 +715,7 @@
     },
     {
       "id": "C094",
-      "question": "If this Unit gains the turn it's played, but you have not played a Program yet. Can this Unit attack?",
+      "question": "If this Unit gains [ADRENALINE] the turn it's played, but you have not played a Program yet. Can this Unit attack?",
       "answer": "No.",
       "card": "JACKED-IN VOODOO BOY"
     },
@@ -787,14 +787,14 @@
     },
     {
       "id": "C106",
-      "question": "When resolving the effect, can Japantown Jonin choose itself?",
+      "question": "When resolving the [PLAY] effect, can Japantown Jonin choose itself?",
       "answer": "Yes.",
       "card": "JAPANTOWN JONIN"
     },
     {
       "id": "C107",
       "question": "What does the text \"This Unit wins all fights against CORPO Units.\" mean?",
-      "answer": "This applies when this Unit fights an opposing CORPO Unit. This Unit will always be determined to be the potential winner when comparing power in a fight.",
+      "answer": "This applies when this Unit fights an opposing CORPO Unit. This Unit will always be determined to be the potential winner when",
       "card": "JOHNNY SILVERHAND: NEVER STOP FIGHTING"
     },
     {
@@ -836,7 +836,7 @@
     {
       "id": "C114",
       "question": "You activated Johnny Silverhand's effect and chose a friendly ROCKER Unit you played this turn. That same friendly ROCKER Unit is given the effect \"The next time this Unit attacks this turn, it may attack ready Units.\" Can you then declare an attack with the friendly ROCKER Unit towards a ready rival Unit?",
-      "answer": "Yes. - Once you declare the attack, you can also choose to target a ready Unit as a valid attack target through the given effect of \"The next time this Unit attacks this turn, it may attack ready Units.\"",
+      "answer": "Yes. - Once you declare the attack, you can also choose to target a ready Unit as a valid attack target through the given effect",
       "card": "JOHNNY SILVERHAND: ROCKING RENEGADE"
     },
     {
@@ -901,7 +901,7 @@
     },
     {
       "id": "C125",
-      "question": "When resolving the effect, do you have to look at a friendly face-down Legend?",
+      "question": "When resolving the [ATTACK] effect, do you have to look at a friendly face-down Legend?",
       "answer": "Yes.",
       "card": "KIROSHI OPTICS"
     },
@@ -913,7 +913,7 @@
     },
     {
       "id": "C127",
-      "question": "If you already used on another Unit, can you activate again on La Llorona during the same React step?",
+      "question": "If you already used [BLOCKER] on another Unit, can you activate [BLOCKER] again on La Llorona during the same React step?",
       "answer": "Yes.",
       "card": "LA LLORONA: GHOST OF THE PAST"
     },
@@ -961,7 +961,7 @@
     },
     {
       "id": "C135",
-      "question": "If an effect triggers at the same time the effect from Lizzy Wizzy triggers and go into pending. You choose to resolve the Lizzy Wizzy effect first to play a Program from your trash. Can you resolve the previous pending effect before the played Program resolves?",
+      "question": "If an effect triggers at the same time the [PLAY] effect from Lizzy Wizzy triggers and go into pending. You choose to resolve the Lizzy Wizzy effect first to play a Program from your trash. Can you resolve the previous pending effect before the played Program resolves?",
       "answer": "No.",
       "card": "LIZZY WIZZY: DELICATE WEAPON"
     },
@@ -985,7 +985,7 @@
     },
     {
       "id": "C139",
-      "question": "When resolving the effect, can you discard 1 Program even if you do not get the rest of the effect?",
+      "question": "When resolving the [PLAY] effect, can you discard 1 Program even if you do not get the rest of the effect?",
       "answer": "No.",
       "card": "MAMAN BRIGITTE: SPIRIT OF DEATH"
     },
@@ -997,7 +997,7 @@
     },
     {
       "id": "C141",
-      "question": "When you resolve the effect, do you have to swap a friendly Gig with a rival Gig?",
+      "question": "When you resolve the [PLAY] effect, do you have to swap a friendly Gig with a rival Gig?",
       "answer": "No.",
       "card": "MAXTAC AV"
     },
@@ -1015,7 +1015,7 @@
     },
     {
       "id": "C144",
-      "question": "If you played a Unit with and then defeated a rival's MaxTac Suppression Team that was already in the rival's Field area. Can the Unit with that you played now declare an attack?",
+      "question": "If you played a Unit with [ADRENALINE] and then defeated a rival's MaxTac Suppression Team that was already in the rival's Field area. Can the Unit with [ADRENALINE] that you played now declare an attack?",
       "answer": "Yes.",
       "card": "MAXTAC SUPPRESSION TEAM"
     },
@@ -1039,7 +1039,7 @@
     },
     {
       "id": "C148",
-      "question": "When resolving the effect, do I have to choose a rival Unit to defeat if there is a valid target?",
+      "question": "When resolving the [PLAY] effect, do I have to choose a rival Unit to defeat if there is a valid target?",
       "answer": "Yes.",
       "card": "MINOTAUR"
     },
@@ -1069,13 +1069,13 @@
     },
     {
       "id": "C153",
-      "question": "At the end of your turn, if you have less ☆ (Street Cred) than a Rival, do you have to ready this Unit if it is spent? Yes.",
-      "answer": "MOX INCITERS",
+      "question": "☆ At the end of your turn, if you have less (Street Cred) than a Rival, do you have to ready this Unit if it is spent?",
+      "answer": "Yes.",
       "card": "MODDED MURAMASA"
     },
     {
       "id": "C154",
-      "question": "If you resolve the effect on a rival Unit that has the text \"This Unit can't attack,\" will that rival Unit now be able to attack on the Rival's next turn?",
+      "question": "If you resolve the [PLAY] effect on a rival Unit that has the text \"This Unit can't attack,\" will that rival Unit now be able to attack on the Rival's next turn?",
       "answer": "No.",
       "card": "MODDED MURAMASA"
     },
@@ -1087,14 +1087,14 @@
     },
     {
       "id": "C156",
-      "question": "When you have less ☆ (Street Cred) than a Rival, you declare an attack on that Rival's Gig area. During that attack's React step, your Rival now has more ☆ (Street Cred) than you. Will your Rival now be able to activate on a rival Unit?",
+      "question": "☆ When you have less (Street Cred) than a Rival, you declare an attack on that Rival's Gig area. During that attack's ☆ React step, your Rival now has more (Street Cred) than you. Will your Rival now be able to activate [BLOCKER] on a rival Unit?",
       "answer": "Yes.",
       "card": "MT0D12 FLATHEAD"
     },
     {
       "id": "C157",
-      "question": "When you are resolving the effect of Muamar Reyes, can you choose \"A friendly Unit can't be defeated in a fight this turn.\" even if there are no friendly Units?",
-      "answer": "Yes. - There will be no Units to choose from at the time of resolution, and you will do as much as you can when resolving the effect.",
+      "question": "When you are resolving the [CALL] effect of Muamar Reyes, can you choose \"A friendly Unit can't be defeated in a fight this turn.\" even if there are no friendly Units?",
+      "answer": "Yes. - There will be no Units to choose from at the time of resolution, and you will do as much as you can when resolving the",
       "card": "MUAMAR REYES: EL CAPITÁN"
     },
     {
@@ -1129,7 +1129,7 @@
     },
     {
       "id": "C163",
-      "question": "When you spend a friendly Unit with the keyword to declare an attack while equipped with NetWatch Netdriver, both effects trigger at the same time. Can you choose the order in which to resolve the two now-pending effects??",
+      "question": "When you spend a friendly Unit with the [ATTACK] keyword to declare an attack while equipped with NetWatch Netdriver, both effects trigger at the same time. Can you choose the order in which to resolve the two now-pending effects??",
       "answer": "Yes.",
       "card": "NETWATCH NETDRIVER"
     },
@@ -1165,7 +1165,7 @@
     },
     {
       "id": "C169",
-      "question": "When resolving the effect, will this Unit be spent even if there is no rival Unit?",
+      "question": "When resolving the [PLAY] effect, will this Unit be spent even if there is no rival Unit?",
       "answer": "Yes.",
       "card": "OFFDUTY MALFINI"
     },
@@ -1201,19 +1201,19 @@
     },
     {
       "id": "C175",
-      "question": "If an equipped Zetatech Faceplate is triggered and goes into pending when you activate the 1 €$ effect. When you resolve the effect, you move the Zetatech Faceplate to another Unit; can you resolve the pending effect from the Zetatech Faceplate?",
-      "answer": "Yes. The effect went into pending from the Unit the Zetatech Faceplate was equipped with before it was moved, and the Unit will resolve the effect from the Zetatech Faceplate even if it is no longer equipped.",
+      "question": "If an equipped Zetatech Faceplate is triggered and goes into pending when you activate the [QUICK] 1 €$ effect. When you resolve the effect, you move the Zetatech Faceplate to another Unit; can you resolve the pending effect from the Zetatech Faceplate?",
+      "answer": "Yes. The effect went into pending from the Unit the Zetatech Faceplate was equipped with before it was moved, and the Unit",
       "card": "OVERWATCH: PANAM'S GIFT"
     },
     {
       "id": "C176",
-      "question": "When resolving the effect, do you choose a rival Unit already in the Field area?",
+      "question": "When resolving the [PLAY] effect, do you choose a rival Unit already in the Field area?",
       "answer": "Yes.",
       "card": "PACIFICA NETRUNNER"
     },
     {
       "id": "C177",
-      "question": "When resolving Padre's effect, can you choose \"Spend a rival Unit\" even if there are no rival Units?",
+      "question": "When resolving Padre's [CALL] effect, can you choose \"Spend a rival Unit\" even if there are no rival Units?",
       "answer": "Yes.",
       "card": "PADRE: MAN OF THE CROSS"
     },
@@ -1243,7 +1243,7 @@
     },
     {
       "id": "C182",
-      "question": "When resolving the effect, do you count all friendly face-up Legends in the field and the Legends area?",
+      "question": "When resolving the [ATTACK] effect, do you count all friendly face-up Legends in the field and the Legends area?",
       "answer": "Yes.",
       "card": "PANAM PALMER: STRENGTH THROUGH FAMILY"
     },
@@ -1267,7 +1267,7 @@
     },
     {
       "id": "C186",
-      "question": "When resolving the or effects, can you choose to discard 1 Program if there are no rival Units in the Field area?",
+      "question": "When resolving the [PLAY] or [ATTACK] effects, can you choose to discard 1 Program if there are no rival Units in the Field area?",
       "answer": "Yes.",
       "card": "PLACIDE: VOODOO SENTINEL"
     },
@@ -1285,7 +1285,7 @@
     },
     {
       "id": "C189",
-      "question": "Does the effect of Riot Shield force my Rival to activate on their turn if they can?",
+      "question": "Does the effect of Riot Shield force my Rival to activate [GO SOLO] on their turn if they can?",
       "answer": "No.",
       "card": "RIOT SHIELD"
     },
@@ -1297,7 +1297,7 @@
     },
     {
       "id": "C191",
-      "question": "Can you activate the effect on River Ward and fail to play a Gear from your hand?",
+      "question": "Can you activate the [QUICK] effect on River Ward and fail to play a Gear from your hand?",
       "answer": "Yes.",
       "card": "RIVER WARD: DETECTIVE ON THE HUNT"
     },
@@ -1334,12 +1334,12 @@
     {
       "id": "C197",
       "question": "What happens to a Gear equipped to a Legend when the Legend is defeated?",
-      "answer": "When a Legend leaves the field or the legend's area, its equipped Gear follows the Legend to that new area; Gear cannot be equipped in the trash. So, when you remove the Legend from play, the Gear remains in the trash.",
+      "answer": "When a Legend leaves the field or the legend's area, its equipped Gear follows the Legend to that new area; Gear cannot be",
       "card": "ROGUE AMENDIARES: PREEM SOLO"
     },
     {
       "id": "C198",
-      "question": "If you play Rogue Amendiares on your rival's turn during the React step. Will you be able to activate the 2€ $, effect this turn?",
+      "question": "If you play Rogue Amendiares on your rival's turn during the React step. Will you be able to activate the [QUICK] 2 € $, effect this turn?",
       "answer": "No.",
       "card": "ROGUE AMENDIARES: QUEEN OF THE AFTERLIFE"
     },
@@ -1358,18 +1358,18 @@
     {
       "id": "C201",
       "question": "During this turn, you've already resolved the first effect of a friendly Rogue Amendiares, Queen of the Afterlife, in play; then you play another Rogue Amendiares. If another friendly Unit steals a Gig with a value less than its power this turn, will it trigger the effect of the Rogue Amendiares you played this turn?",
-      "answer": "No. - The first effect of Rogue Amendiares triggers only on \"The first time another friendly Unit steals a Gig with value less than its power each turn\"; any other time this turn would be the second time, and so forth.",
+      "answer": "No. - The first effect of Rogue Amendiares triggers only on \"The first time another friendly Unit steals a Gig with value less",
       "card": "ROGUE AMENDIARES: QUEEN OF THE AFTERLIFE"
     },
     {
       "id": "C202",
-      "question": "When you resolve the effect, do you have to defeat a rival Unit if there is a valid target?",
+      "question": "When you resolve the [PLAY] effect, do you have to defeat a rival Unit if there is a valid target?",
       "answer": "Yes.",
       "card": "ROYCE: DON'T CALL ME SIMON"
     },
     {
       "id": "C203",
-      "question": "If a rival Unit's base power of 4 has been lowered by -2 through an effect. Can you defeat that rival Unit with Royce's effect?",
+      "question": "If a rival Unit's base power of 4 has been lowered by -2 through an effect. Can you defeat that rival Unit with Royce's [PLAY] effect?",
       "answer": "Yes.",
       "card": "ROYCE: DON'T CALL ME SIMON"
     },
@@ -1388,7 +1388,7 @@
     {
       "id": "C206",
       "question": "What happens to a Gear equipped to a Legend when the Legend is defeated?",
-      "answer": "When a Legend leaves the field or the legend's area, its equipped Gear follows the Legend to that new area; Gear cannot be equipped in the trash. So, when you remove the Legend from play, the Gear remains in the trash.",
+      "answer": "When a Legend leaves the field or the legend's area, its equipped Gear follows the Legend to that new area; Gear cannot be",
       "card": "ROYCE: PSYCHO ON THE EDGE"
     },
     {
@@ -1441,7 +1441,7 @@
     },
     {
       "id": "C215",
-      "question": "Will you be able to trigger and resolve the effect before you declare a valid attack target with Sasha Yakovleva?",
+      "question": "Will you be able to trigger and resolve the [ATTACK] effect before you declare a valid attack target with Sasha Yakovleva?",
       "answer": "No.",
       "card": "SASHA YAKOVLEVA: WON'T LET YOU DOWN"
     },
@@ -1465,13 +1465,13 @@
     },
     {
       "id": "C219",
-      "question": "Will you have to add another Unit from your trash when resolving the effect?",
+      "question": "Will you have to add another Unit from your trash when resolving the [DEFEATED] effect?",
       "answer": "Yes.",
       "card": "SCREW: LOVELORN FOOL"
     },
     {
       "id": "C220",
-      "question": "When you resolve the effect, can you add another Screw, Lovelorn Fool from your trash to your hand?",
+      "question": "When you resolve the [DEFEATED] effect, can you add another Screw, Lovelorn Fool from your trash to your hand?",
       "answer": "Yes.",
       "card": "SCREW: LOVELORN FOOL"
     },
@@ -1483,13 +1483,13 @@
     },
     {
       "id": "C222",
-      "question": "When you search the top 3 cards of your deck with the effect, can you choose not to reveal any cards, even if there is a valid target, and then bottom-deck them in a random order?",
+      "question": "When you search the top 3 cards of your deck with the [ATTACK] effect, can you choose not to reveal any cards, even if there is a valid target, and then bottom-deck them in a random order?",
       "answer": "Yes.",
       "card": "SKETCHY RIPPER"
     },
     {
       "id": "C223",
-      "question": "If the effect has finished resolving with this Unit at 3 power and then, during the attack, this Unit has 5+ power. Can you draw 1 from the effect?",
+      "question": "If the [ATTACK] effect has finished resolving with this Unit at 3 power and then, during the attack, this Unit has 5+ power. Can you draw 1 from the effect?",
       "answer": "No.",
       "card": "SWORDWISE HUSCLE"
     },
@@ -1513,13 +1513,13 @@
     },
     {
       "id": "C227",
-      "question": "Do you have to reveal the friendly face-down Legend you look at when resolving this Unit's effect?",
+      "question": "Do you have to reveal the friendly face-down Legend you look at when resolving this Unit's [DEFEATED] effect?",
       "answer": "No.",
       "card": "T-BUG: AMATEUR PHILOSOPHER"
     },
     {
       "id": "C228",
-      "question": "When resolving this Unit's effect, do you have to look at all your friendly face-down Legends?",
+      "question": "When resolving this Unit's [DEFEATED] effect, do you have to look at all your friendly face-down Legends?",
       "answer": "Yes.",
       "card": "T-BUG: AMATEUR PHILOSOPHER"
     },
@@ -1537,7 +1537,7 @@
     },
     {
       "id": "C231",
-      "question": "When you spend a friendly Unit with the keyword to declare an attack while equipped with Tetratronic Rippler, both effects trigger at the same time. Can you choose the order in which to resolve the two now-pending effects?",
+      "question": "When you spend a friendly Unit with the [ATTACK] keyword to declare an attack while equipped with Tetratronic Rippler, both effects trigger at the same time. Can you choose the order in which to resolve the two now-pending effects?",
       "answer": "Yes.",
       "card": "TETRATRONIC RIPPLER"
     },
@@ -1567,7 +1567,7 @@
     },
     {
       "id": "C236",
-      "question": "When you resolve the effect to bottom-deck the equipped Unit or Legend, will the Gear that moved with it to the trash also be bottom-decked?",
+      "question": "When you resolve the [DEFEATED] effect to bottom-deck the equipped Unit or Legend, will the Gear that moved with it to the trash also be bottom-decked?",
       "answer": "No.",
       "card": "THE RELIC: EXPERIMENTAL BIOCHIP"
     },
@@ -1603,19 +1603,19 @@
     },
     {
       "id": "C242",
-      "question": "If you do not Call a Legend for free when resolving the effect. If you use the Call a Legend game action later this turn, can you do it for free?",
+      "question": "If you do not Call a Legend for free when resolving the [PLAY] effect. If you use the Call a Legend game action later this turn, can you do it for free?",
       "answer": "No.",
       "card": "TYGER'S WHISPER"
     },
     {
       "id": "C243",
-      "question": "If you play this Unit on your rival's turn, will you be able to Call a Legend for free when resolving the effect?",
+      "question": "If you play this Unit on your rival's turn, will you be able to Call a Legend for free when resolving the [PLAY] effect?",
       "answer": "Yes.",
       "card": "TYGER'S WHISPER"
     },
     {
       "id": "C244",
-      "question": "If you already Called a Legend once this turn, can you Call a Legend for free when resolving the effect?",
+      "question": "If you already Called a Legend once this turn, can you Call a Legend for free when resolving the [PLAY] effect?",
       "answer": "No.",
       "card": "TYGER'S WHISPER"
     },
@@ -1627,7 +1627,7 @@
     },
     {
       "id": "C246",
-      "question": "If your Valentino Guerra attacks a rival Unit with that is in the ready position, can the attacked rival Unit in the ready position activate during the React step?",
+      "question": "If your Valentino Guerra attacks a rival Unit with [BLOCKER] that is in the ready position, can the attacked rival Unit in the ready position activate [BLOCKER] during the React step?",
       "answer": "No.",
       "card": "VALENTINO GUERRERA"
     },
@@ -1639,7 +1639,7 @@
     },
     {
       "id": "C248",
-      "question": "Can you play this Legend to the Field area by paying its cost instead of paying the cost to activate the keyword?",
+      "question": "Can you play this Legend to the Field area by paying its cost instead of paying the cost to activate the [GO SOLO] keyword?",
       "answer": "Yes.",
       "card": "V: CORPORATE EXILE"
     },
@@ -1663,13 +1663,13 @@
     },
     {
       "id": "C252",
-      "question": "When you search the top 5 cards of your deck with the effect, can you choose not to reveal any cards, even if there is a valid target, and instead put them on the bottom of the deck in random order?",
+      "question": "When you search the top 5 cards of your deck with the [CALL] effect, can you choose not to reveal any cards, even if there is a valid target, and instead put them on the bottom of the deck in random order?",
       "answer": "Yes.",
       "card": "VIKTOR VEKTOR: SIT DOWN AND RELAX"
     },
     {
       "id": "C253",
-      "question": "When you resolve the effect, can you choose not to play a CYBERWARE Gear costing 2 or less from your trash for free?",
+      "question": "When you resolve the [PLAY] effect, can you choose not to play a CYBERWARE Gear costing 2 or less from your trash for free?",
       "answer": "No.",
       "card": "VIKTOR VEKTOR: YOU MIGHT FEEL A LITTLE PINCH"
     },
@@ -1681,25 +1681,25 @@
     },
     {
       "id": "C255",
-      "question": "After you Trash 3 with the effect will you be forced to add 1 BRAINDANCE Program from the trash to your hand if there is a valid target?",
+      "question": "After you Trash 3 with the [CALL] effect will you be forced to add 1 BRAINDANCE Program from the trash to your hand if there is a valid target?",
       "answer": "Yes.",
       "card": "V: STREETKID"
     },
     {
       "id": "C256",
-      "question": "If you have only 2 cards left in your deck when you resolve the effect, will you be forced to trash them?",
+      "question": "If you have only 2 cards left in your deck when you resolve the [CALL] effect, will you be forced to trash them?",
       "answer": "Yes.",
       "card": "V: STREETKID"
     },
     {
       "id": "C257",
-      "question": "Can you add 1 for each BRAINDANCE Program that is trashed with the effect?",
+      "question": "Can you add 1 for each BRAINDANCE Program that is trashed with the [CALL] effect?",
       "answer": "No.",
       "card": "V: STREETKID"
     },
     {
       "id": "C258",
-      "question": "When you are resolving the effect of Wakako Okada, can you choose \"Give a rival Unit -2 power this turn\" even if there are no rival Units?",
+      "question": "When you are resolving the [CALL] effect of Wakako Okada, can you choose \"Give a rival Unit -2 power this turn\" even if there are no rival Units?",
       "answer": "Yes.",
       "card": "WAKAKO OKADA: PEACE AND HARMONY"
     },
@@ -1729,7 +1729,7 @@
     },
     {
       "id": "C263",
-      "question": "You played a Westbrook Netrunner, resolved its effect, and ended your turn. During your rival's next turn, they use an effect to defeat your Westbrook Netrunner. Can the rival Legends now steal a Gig with a value lower than their power during that turn?",
+      "question": "You played a Westbrook Netrunner, resolved its [PLAY] effect, and ended your turn. During your rival's next turn, they use an effect to defeat your Westbrook Netrunner. Can the rival Legends now steal a Gig with a value lower than their power during that turn?",
       "answer": "No.",
       "card": "WESTBROOK NETRUNNER"
     },
@@ -1789,7 +1789,7 @@
     },
     {
       "id": "C273",
-      "question": "Does the effect of Yorinobu Arasaka, \"It can attack rival Units this turn,\" allow the Unit to declare an attack on a ready rival Unit this turn?",
+      "question": "Does the [PLAY] effect of Yorinobu Arasaka, \"It can attack rival Units this turn,\" allow the Unit to declare an attack on a ready rival Unit this turn?",
       "answer": "No. You still need a spent rival Unit as a valid attack target.",
       "card": "YORINOBU ARASAKA: STEEL DRAGON"
     },
@@ -1807,7 +1807,7 @@
     },
     {
       "id": "C276",
-      "question": "When you spend a friendly Unit with the keyword to declare an attack while equipped with Zetatech Faceplate, both effects trigger at the same time. Can you choose the order in which to resolve the two now-pending effects?",
+      "question": "When you spend a friendly Unit with the [ATTACK] keyword to declare an attack while equipped with Zetatech Faceplate, both effects trigger at the same time. Can you choose the order in which to resolve the two now-pending effects?",
       "answer": "Yes.",
       "card": "ZETATECH FACEPLATE"
     },
