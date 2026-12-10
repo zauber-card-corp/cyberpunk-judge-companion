@@ -1630,7 +1630,7 @@
       "section": "Game Areas",
       "chapter": 5,
       "title": "",
-      "text": "While a Legend is face-up in the Legends area, you may activate its effect during your main phase.",
+      "text": "While a Legend is face-up in the Legends area, you may activate its [SPEND ICON] effect during your main phase.",
       "page": 1
     },
     {
@@ -2654,7 +2654,7 @@
       "section": "Turn Order",
       "chapter": 8,
       "title": "",
-      "text": "You cannot activate effects on Lagging Units. See 11.3 Lag. 8.15 ATTACK As an action during your Main phase, you may attack with a Unit. For the full rules on attacking, see 9 ATTACK, FIGHT, AND STEAL. END OF TURN",
+      "text": "You cannot activate [SPEND ICON] effects on Lagging Units. See 11.3 Lag. 8.15 ATTACK As an action during your Main phase, you may attack with a Unit. For the full rules on attacking, see 9 ATTACK, FIGHT, AND STEAL. END OF TURN",
       "page": 1
     },
     {
@@ -2894,7 +2894,7 @@
       "section": "Attack, Fight, and Steal",
       "chapter": 9,
       "title": "",
-      "text": "You may activate the effect on a ready Unit as a reaction.",
+      "text": "You may activate [BLOCKER] on a ready Unit as a reaction.",
       "page": 1
     },
     {
@@ -2902,7 +2902,7 @@
       "section": "Attack, Fight, and Steal",
       "chapter": 9,
       "title": "",
-      "text": "When a Unit uses , it becomes the defending Unit, fully replacing the previous attack target.",
+      "text": "When a Unit uses [BLOCKER], it becomes the defending Unit, fully replacing the previous attack target.",
       "page": 1
     },
     {
@@ -2910,7 +2910,7 @@
       "section": "Attack, Fight, and Steal",
       "chapter": 9,
       "title": "",
-      "text": "You may activate any effects with the keyword as a reaction. See 11.30 .",
+      "text": "You may activate any effects with the [QUICK] keyword as a reaction. See 11.30 [QUICK].",
       "page": 1
     },
     {
@@ -2918,7 +2918,7 @@
       "section": "Attack, Fight, and Steal",
       "chapter": 9,
       "title": "",
-      "text": "If an effect on a Program in your hand has the keyword, you may play that Program as a reaction.",
+      "text": "If an effect on a Program in your hand has the [QUICK] keyword, you may play that Program as a reaction.",
       "page": 1
     },
     {
@@ -3862,7 +3862,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "Street Cred",
-      "text": "The symbol is shorthand for Street Cred.",
+      "text": "The [STREET CRED SYMBOL] is shorthand for Street Cred.",
       "page": 1
     },
     {
@@ -3894,7 +3894,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "Lagging Units can’t activate effects.",
+      "text": "Lagging Units can’t activate [SPEND ICON] effects.",
       "page": 1
     },
     {
@@ -4166,7 +4166,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "A defeated Unit is considered to be in the trash while resolving effects and any effects that trigger on a defeat. See 11.23 .",
+      "text": "A defeated Unit is considered to be in the trash while resolving [DEFEATED] effects and any effects that trigger on a defeat. See 11.23 [DEFEATED].",
       "page": 1
     },
     {
@@ -4518,7 +4518,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "When you flip a Legend face up this way it activates any keyword effects on that Legend. See 11.22 .",
+      "text": "When you flip a Legend face up this way it activates any [CALL] keyword effects on that Legend. See 11.22 [CALL].",
       "page": 1
     },
     {
@@ -4726,7 +4726,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "(Spend Icon)",
-      "text": "The symbol is shorthand for an activation cost. It means: “Spend this Unit or Legend to activate the following effect.” EXAMPLE: A friendly Unit has the effect “ Draw 1.” The symbol is an activation cost. You must specifically spend this Unit to pay for this effect. If you do, you draw a card.",
+      "text": "The [SPEND ICON] is shorthand for an activation cost. It means: “Spend this Unit or Legend to activate the following effect.” EXAMPLE: A friendly Unit has the effect “[SPEND ICON] Draw 1.” The [SPEND ICON] is an activation cost. You must specifically spend this Unit to pay for this effect. If you do, you draw a card.",
       "page": 1
     },
     {
@@ -4734,7 +4734,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "To activate a effect, you must spend the card with the express purpose of paying its activation cost. When you spend a Unit or Legend with this symbol for any other reason, it does not activate the effect.",
+      "text": "To activate a [SPEND ICON] effect, you must spend the card with the express purpose of paying its activation cost. When you spend a Unit or Legend with this symbol for any other reason, it does not activate the [SPEND ICON] effect.",
       "page": 1
     },
     {
@@ -4742,7 +4742,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "After paying the cost to use a effect, immediately resolve the effect.",
+      "text": "After paying the cost to use a [SPEND ICON] effect, immediately resolve the effect.",
       "page": 1
     },
     {
@@ -4750,7 +4750,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "If additional effects conditions are met in the process of using a effect, resolve the effect first, then resolve any other pending effects. 11.20 X €$",
+      "text": "If additional effects conditions are met in the process of using a [SPEND ICON] effect, resolve the [SPEND ICON] effect first, then resolve any other pending effects. 11.20 X €$",
       "page": 1
     },
     {
@@ -5094,14 +5094,8 @@
     }
   ],
   "keywordAudit": {
-    "source": "Official Comprehensive Rules, updated November 17, 2026",
-    "sourcePages": [
-      38,
-      52,
-      53,
-      54,
-      55
-    ],
+    "source": "Official Comprehensive Rules, last updated November 17, 2026",
+    "sourcePagesReviewed": "1-57",
     "format": "[ALL CAPS]",
     "triggerKeywords": [
       "ATTACK",
@@ -5116,6 +5110,11 @@
       "QUICK"
     ],
     "totalNamedKeywords": 8,
-    "note": "Labels restored where highlighted keyword text was omitted by PDF text extraction."
+    "additionalShorthandLabels": [
+      "SPEND ICON",
+      "STREET CRED SYMBOL"
+    ],
+    "additionalShorthandNote": "These are descriptive text replacements for non-word symbols, not additional named keywords.",
+    "note": "Restored missing highlighted keyword labels and icon glyphs throughout the Comprehensive Rules, not only in the keyword definition section."
   }
 }

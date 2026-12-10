@@ -4,7 +4,7 @@
   "comprehensiveUpdated": "November 17, 2026",
   "tournamentUpdated": "December 3, 2026",
   "offline": true,
-  "status": "Comprehensive Rules keyword labels restored from official source PDF; FAQ keyword transcription retained.",
+  "status": "Comprehensive Rules keyword labels and missing icon glyphs restored throughout the source document.",
   "faqGeneralCount": 25,
   "faqCardCount": 278,
   "faqUpdated": "November 9, 2026",
@@ -34,5 +34,10 @@
     "QUICK"
   ],
   "comprehensiveKeywordFormatting": "[ALL CAPS]",
-  "comprehensiveKeywordSourceUpdated": "November 17, 2026"
+  "comprehensiveKeywordSourceUpdated": "November 17, 2026",
+  "comprehensiveKeywordSourcePagesReviewed": "1-57",
+  "comprehensiveShorthandLabels": [
+    "SPEND ICON",
+    "STREET CRED SYMBOL"
+  ]
 }
