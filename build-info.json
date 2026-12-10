@@ -4,7 +4,7 @@
   "comprehensiveUpdated": "November 17, 2026",
   "tournamentUpdated": "December 3, 2026",
   "offline": true,
-  "status": "full FAQ keyword transcription restored from source PDF",
+  "status": "Comprehensive Rules keyword labels restored from official source PDF; FAQ keyword transcription retained.",
   "faqGeneralCount": 25,
   "faqCardCount": 278,
   "faqUpdated": "November 9, 2026",
@@ -20,5 +20,19 @@
     "DEFEATED",
     "PLAY",
     "CALL"
-  ]
+  ],
+  "comprehensiveKeywordAudit": true,
+  "comprehensiveKeywordCount": 8,
+  "comprehensiveKeywordTerms": [
+    "ATTACK",
+    "CALL",
+    "PLAY",
+    "DEFEATED",
+    "ADRENALINE",
+    "BLOCKER",
+    "GO SOLO",
+    "QUICK"
+  ],
+  "comprehensiveKeywordFormatting": "[ALL CAPS]",
+  "comprehensiveKeywordSourceUpdated": "November 17, 2026"
 }

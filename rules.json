@@ -326,7 +326,7 @@
       "section": "Golden Rules",
       "chapter": 2,
       "title": "",
-      "text": "If an effect on a card allows or requires you to do something but another effect prevents it, the preventing effect always takes precedence. EXAMPLE: A Rival plays a Unit with , which allows it to attack the turn it’s played. But a friendly Unit’s card text reads “Rival Units can't attack the turn they're played.” The preventing of the attack takes precedence, so the rival Unit can’t attack this turn. PLAYERS ACTIVATE WITH DISCRETION",
+      "text": "If an effect on a card allows or requires you to do something but another effect prevents it, the preventing effect always takes precedence. EXAMPLE: A Rival plays a Unit with [ADRENALINE], which allows it to attack the turn it’s played. But a friendly Unit’s card text reads “Rival Units can't attack the turn they're played.” The preventing of the attack takes precedence, so the rival Unit can’t attack this turn. PLAYERS ACTIVATE WITH DISCRETION",
       "page": 1
     },
     {
@@ -3478,7 +3478,7 @@
       "section": "Effects",
       "chapter": 10,
       "title": "",
-      "text": "If a trigger effect has conditions beyond the trigger, those conditions do not need to be true when it triggers, only when you resolve it. EXAMPLE: A friendly Unit with power 3 has an effect reads \" If this Unit has power 5+, draw 1.\" It has a Gear with the effect \"When this Unit or Legend is spent, give it +2 power this turn.\" You declare an attack with the first friendly Unit; it only has power 3 when the trigger enters pending, then gains the +2 power, making it power 5 at resolution. So, you draw a card.",
+      "text": "If a trigger effect has conditions beyond the trigger, those conditions do not need to be true when it triggers, only when you resolve it. EXAMPLE: A friendly Unit with power 3 has an effect reads \"[ATTACK] If this Unit has power 5+, draw 1.\" It has a Gear with the effect \"When this Unit or Legend is spent, give it +2 power this turn.\" You declare an attack with the first friendly Unit; it only has power 3 when the [ATTACK] trigger enters pending, then gains the +2 power, making it power 5 at resolution. So, you draw a card.",
       "page": 1
     },
     {
@@ -3502,7 +3502,7 @@
       "section": "Effects",
       "chapter": 10,
       "title": "",
-      "text": "Triggered effects may use timing labels such as , , , or , or timing text such as “when,” “at the start of,” “at the end of,” and variations thereof. See 11 TERMS > Trigger Keywords.",
+      "text": "Triggered effects may use timing labels such as [ATTACK], [CALL], [PLAY], or [DEFEATED], or timing text such as “when,” “at the start of,” “at the end of,” and variations thereof. See 11 TERMS > Trigger Keywords.",
       "page": 1
     },
     {
@@ -3510,7 +3510,7 @@
       "section": "Effects",
       "chapter": 10,
       "title": "",
-      "text": "When there are multiple trigger keywords before an effect, the effect activates when either trigger is met. EXAMPLE: A Unit's effect reads \" Adjust a Gig by up to 1.\" The effect triggers when you play the Unit, and also triggers each time the Unit attacks. ACTIVATED EFFECTS",
+      "text": "When there are multiple trigger keywords before an effect, the effect activates when either trigger is met. EXAMPLE: A Unit's effect reads \"[PLAY] [ATTACK] Adjust a Gig by up to 1.\" The effect triggers when you play the Unit, and also triggers each time the Unit attacks. ACTIVATED EFFECTS",
       "page": 1
     },
     {
@@ -4774,15 +4774,15 @@
       "section": "Terms",
       "chapter": 11,
       "title": "Trigger Keywords",
-      "text": "Trigger keywords are a shorthand for specific conditions. When those conditions are met, the effect associated with it automatically becomes pending. EXAMPLE: A friendly Unit has the effect “ Draw 1.” is a timing trigger. Whenever this Unit attacks, you draw a card. 11.22",
+      "text": "Trigger keywords are a shorthand for specific conditions. When those conditions are met, the effect associated with it automatically becomes pending. EXAMPLE: A friendly Unit has the effect “[ATTACK] Draw 1.” [ATTACK] is a timing trigger. Whenever this Unit attacks, you draw a card. 11.22",
       "page": 1
     },
     {
       "id": "11.22.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The trigger is shorthand for “When you flip this Legend face-up through the ‘Call a Legend’ action, [...]”",
+      "title": "[CALL]",
+      "text": "The [CALL] trigger is shorthand for “When you flip this Legend face-up through the ‘Call a Legend’ action, [...]”",
       "page": 1
     },
     {
@@ -4790,15 +4790,15 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "The effect attached to the trigger becomes pending when you reveal the Called Legend. 11.23",
+      "text": "The effect attached to the [CALL] trigger becomes pending when you reveal the Called Legend. 11.23",
       "page": 1
     },
     {
       "id": "11.23.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The trigger is shorthand for ”When this Unit, Legend, or Gear is defeated, [...]”",
+      "title": "[DEFEATED]",
+      "text": "The [DEFEATED] trigger is shorthand for ”When this Unit, Legend, or Gear is defeated, [...]”",
       "page": 1
     },
     {
@@ -4806,7 +4806,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "The effect attached to the trigger becomes pending when the Unit has been declared defeated moves to trash. See 11.6 Defeat.",
+      "text": "The effect attached to the [DEFEATED] trigger becomes pending when the Unit has been declared defeated moves to trash. See 11.6 Defeat.",
       "page": 1
     },
     {
@@ -4814,15 +4814,15 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "While resolving a Unit, Legend’s effects, use the information from when the piece was last on the field or in the Legend’s area, including its equipped state and power adjustments. EXAMPLE: A friendly Unit’s Gear has the effect “ Play another Unit with cost 9 or less from your trash for free. Then, bottom-deck this Unit.” As soon as the Unit is defeated, it moves to the trash and all its Gear is removed. However, you use the information from when the Unit was on the field while resolving the effect, when it inherited the Gear’s effect. So, you play another Unit from your trash, then bottom-deck the friendly Unit. Because the Unit’s Gear is no longer equipped in the trash, the Gear remains in the trash when you bottom-deck the Unit. 11.24",
+      "text": "While resolving a Unit, Legend’s [DEFEATED] effects, use the information from when the piece was last on the field or in the Legend’s area, including its equipped state and power adjustments. EXAMPLE: A friendly Unit’s Gear has the effect “[DEFEATED] Play another Unit with cost 9 or less from your trash for free. Then, bottom-deck this Unit.” As soon as the Unit is defeated, it moves to the trash and all its Gear is removed. However, you use the information from when the Unit was on the field while resolving the effect, when it inherited the Gear’s effect. So, you play another Unit from your trash, then bottom-deck the friendly Unit. Because the Unit’s Gear is no longer equipped in the trash, the Gear remains in the trash when you bottom-deck the Unit. 11.24",
       "page": 1
     },
     {
       "id": "11.24.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The trigger is shorthand for “When you play this card, [...]”",
+      "title": "[PLAY]",
+      "text": "The [PLAY] trigger is shorthand for “When you play this card, [...]”",
       "page": 1
     },
     {
@@ -4830,15 +4830,15 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "The effect attached to the trigger becomes pending when you meet all the requirements when playing that card type. See 4 CARD TYPES. 11.25",
+      "text": "The effect attached to the [PLAY] trigger becomes pending when you meet all the requirements when playing that card type. See 4 CARD TYPES. 11.25",
       "page": 1
     },
     {
       "id": "11.25.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The trigger is shorthand for “When this Unit attacks, [...]”",
+      "title": "[ATTACK]",
+      "text": "The [ATTACK] trigger is shorthand for “When this Unit attacks, [...]”",
       "page": 1
     },
     {
@@ -4846,7 +4846,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "The effect attached to the trigger becomes pending when you spend the Unit for the purpose of declaring an attack.",
+      "text": "The effect attached to the [ATTACK] trigger becomes pending when you spend the Unit for the purpose of declaring an attack.",
       "page": 1
     },
     {
@@ -4854,7 +4854,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "Any effects triggered by spending this Unit become pending at the same time as any effect(s). See 10 EFFECTS.",
+      "text": "Any effects triggered by spending this Unit become pending at the same time as any [ATTACK] effect(s). See 10 EFFECTS.",
       "page": 1
     },
     {
@@ -4862,7 +4862,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "10 Effects.",
-      "text": "Resolve all pending effects before your Rival’s react step. See 9 ATTACK, FIGHT, AND STEAL > React Step. EFFECT KEYWORDS",
+      "text": "Resolve all pending [ATTACK] effects before your Rival’s react step. See 9 ATTACK, FIGHT, AND STEAL > React Step. EFFECT KEYWORDS",
       "page": 1
     },
     {
@@ -4877,8 +4877,8 @@
       "id": "11.27.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The keyword is shorthand for “This Unit can attack the turn it's played.”",
+      "title": "[ADRENALINE]",
+      "text": "The [ADRENALINE] keyword is shorthand for “This Unit can attack the turn it's played.”",
       "page": 1
     },
     {
@@ -4886,15 +4886,15 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "Units with may attack even if they’re lagging. All other criteria for valid attack targets still apply. See 9 ATTACK, FIGHT, AND STEAL > Declare the Attack. 11.28",
+      "text": "Units with [ADRENALINE] may attack even if they’re lagging. All other criteria for valid attack targets still apply. See 9 ATTACK, FIGHT, AND STEAL > Declare the Attack. 11.28",
       "page": 1
     },
     {
       "id": "11.28.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The keyword is shorthand for “When a rival Unit attacks, you may spend this Unit to redirect the attack to it instead.“",
+      "title": "[BLOCKER]",
+      "text": "The [BLOCKER] keyword is shorthand for “When a rival Unit attacks, you may spend this Unit to redirect the attack to it instead.“",
       "page": 1
     },
     {
@@ -4902,7 +4902,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "Activate as a reaction during the React Step of your Rival’s attack action.",
+      "text": "Activate [BLOCKER] as a reaction during the React Step of your Rival’s attack action.",
       "page": 1
     },
     {
@@ -4910,7 +4910,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "When a Unit uses , it becomes the target of the attacking Unit’s current attack.",
+      "text": "When a Unit uses [BLOCKER], it becomes the target of the attacking Unit’s current attack.",
       "page": 1
     },
     {
@@ -4925,16 +4925,16 @@
       "id": "11.29.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The keyword is shorthand for “Pay this Legend's cost to play it as a ready Unit. It can attack this turn. If it leaves the field, remove it from the game.” 11.30",
+      "title": "[GO SOLO]",
+      "text": "The [GO SOLO] keyword is shorthand for “Pay this Legend's cost to play it as a ready Unit. It can attack this turn. If it leaves the field, remove it from the game.” 11.30",
       "page": 1
     },
     {
       "id": "11.30.1",
       "section": "Terms",
       "chapter": 11,
-      "title": "",
-      "text": "The keyword is shorthand for “You may also activate this effect (or play this Program) as a reaction to a rival Unit’s attack.”",
+      "title": "[QUICK]",
+      "text": "The [QUICK] keyword is shorthand for “You may also activate this effect (or play this Program) as a reaction to a rival Unit’s attack.”",
       "page": 1
     },
     {
@@ -4942,7 +4942,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "A card with the keyword alongside no other effect text means the card can be played during the React Step by paying its cost.",
+      "text": "A card with the [QUICK] keyword alongside no other effect text means the card can be played during the React Step by paying its cost.",
       "page": 1
     },
     {
@@ -4950,7 +4950,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "A card with the keyword alongside other effect text means “While this card is face-up on the field, you can use this effect during the React Step by paying its cost.”",
+      "text": "A card with the [QUICK] keyword alongside other effect text means “While this card is face-up on the field, you can use this effect during the React Step by paying its cost.”",
       "page": 1
     },
     {
@@ -4958,7 +4958,7 @@
       "section": "Terms",
       "chapter": 11,
       "title": "",
-      "text": "You may activate a effect as an action during your Main Phase or as a reaction during the React Step of your Rival’s attack action.",
+      "text": "You may activate a [QUICK] effect as an action during your Main Phase or as a reaction during the React Step of your Rival’s attack action.",
       "page": 1
     },
     {
@@ -5092,5 +5092,30 @@
         "priority"
       ]
     }
-  ]
+  ],
+  "keywordAudit": {
+    "source": "Official Comprehensive Rules, updated November 17, 2026",
+    "sourcePages": [
+      38,
+      52,
+      53,
+      54,
+      55
+    ],
+    "format": "[ALL CAPS]",
+    "triggerKeywords": [
+      "ATTACK",
+      "CALL",
+      "PLAY",
+      "DEFEATED"
+    ],
+    "effectKeywords": [
+      "ADRENALINE",
+      "BLOCKER",
+      "GO SOLO",
+      "QUICK"
+    ],
+    "totalNamedKeywords": 8,
+    "note": "Labels restored where highlighted keyword text was omitted by PDF text extraction."
+  }
 }
