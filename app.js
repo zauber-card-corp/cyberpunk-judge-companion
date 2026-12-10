@@ -12,6 +12,9 @@ async function init(){
  $('#faqSearch').addEventListener('input',renderFAQ);$('#faqFilter').addEventListener('change',renderFAQ);
  $('#globalSearch').addEventListener('input',renderGlobal);
  document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+ $('#backToTop').onclick=()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+ const updateBackToTop=()=>$('#backToTop').classList.toggle('visible',window.scrollY>420);
+ window.addEventListener('scroll',updateBackToTop,{passive:true});updateBackToTop();
  $('#closeDetail').onclick=closeDetail;$('#detail').addEventListener('click',e=>{if(e.target.id==='detail')closeDetail()});
  document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)){e.preventDefault();$('#globalSearch').focus()}if(e.key==='Escape')closeDetail()});
  updateStatus();
